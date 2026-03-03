@@ -23,6 +23,18 @@ redirect_from:
 <div class="ns-project-container">
 
 
+<a href="https://gkouros.github.io/projects/SpecGloss-GS/" class="ns-project-link">
+    <div class="ns-project">
+        <img src="projects/images/spec_teaser.png" alt="Spec-Gloss_Surfels">
+        <div>
+            <div class="ns-project-title">Spec-Gloss Surfels and Normal-Diffuse Priors for Relightable Glossy Objects</div>
+            <div class="ns-project-description">This paper presents a relightable Gaussian Splatting framework that enables accurate reconstruction and realistic relighting of glossy objects. </div>
+            <div class="ns-project-description"> WACV 2026 (Oral)</div>
+        </div>
+    </div>
+  </a>
+
+
   <a href="https://wuminye.github.io/projects/BGTriangle/" class="ns-project-link">
     <div class="ns-project">
         <img src="projects/images/bgtriangle.png" alt="BG-Triangle">
