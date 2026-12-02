@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Minye Wu"
 title_separator          : "-"
 name                     : &name "Minye Wu"
-description              : &description "Postdoctoral Researcher in KU Leuven"
+description              : &description "Lecturer at the University of Derby"
 url                      : https://wuminye.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "wuminye/wuminye.github.io"
@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Minye Wu"
   avatar           : "minyewu.jpg"
-  bio              : "Postdoctoral Researcher"
-  location         : "KU Leuven, Belgium"
+  bio              : "Lecturer at the University of Derby"
+  location         : "United Kingdom"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=aUAnceQAAAAJ"

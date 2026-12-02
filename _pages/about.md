@@ -8,20 +8,24 @@ redirect_from:
   - /about.html
 ---
 
+I am a Lecturer at the University of Derby. My research in 3D computer vision explores how to reconstruct scenes from images, synthesize novel views, and represent dynamic scenes in volumetric video.
 
-
-
-- I am currently working as a Postdoctoral Researcher in the VISICS lab, which is part of ESAT-PSI at Katholieke Universiteit Leuven (KU Leuven), under the mentorship of [Prof. Tinne Tuytelaars](https://www.esat.kuleuven.be/psi/TT). I obtained my Ph.D. degree from the VDI Center at the School of Information Science and Technology, ShanghaiTech University, where I was supervised by [Prof. Jingyi Yu](http://www.yu-jingyi.com/cv/). 
-
-- I earned my Doctorate (Ph.D.) from the University of the Chinese Academy of Sciences, with ShanghaiTech University as my main training institution, in 2021.
-
-- My research focuses on computer vision and 3D representation, including novel view synthesis, volumetric videos, 3D reconstruction, and other 3D-related tasks.
-
+Before joining Derby, I worked with [Prof. Tinne Tuytelaars](https://www.esat.kuleuven.be/psi/TT) as a postdoctoral researcher in the VISICS lab at KU Leuven (ESAT-PSI). I earned my PhD from the University of the Chinese Academy of Sciences in 2021. I conducted my doctoral research at the VDI Center in ShanghaiTech University’s School of Information Science and Technology, under the supervision of [Prof. Jingyi Yu](http://www.yu-jingyi.com/cv/).
 
 # Projects
 
 <div class="ns-project-container">
 
+  <a href="https://tabiiiqwq.github.io/rescue-website/" class="ns-project-link">
+    <div class="ns-project">
+        <img src="projects/images/rescue.webp" alt="Diagram showing how ReSCUE translates a continuous stream of sign language video">
+        <div>
+            <div class="ns-project-title">ReSCUE: Re-translation with Sentence Commitment for Unsegmented Long-Form Simultaneous Sign Language Translation</div>
+            <div class="ns-project-description">ReSCUE translates continuous sign language video into live captions. It revises the current sentence as new signs arrive and finalizes it when it detects a sentence boundary.</div>
+            <div class="ns-project-description">NeurIPS 2026</div>
+        </div>
+    </div>
+  </a>
 
 <a href="https://gkouros.github.io/projects/SpecGloss-GS/" class="ns-project-link">
     <div class="ns-project">
