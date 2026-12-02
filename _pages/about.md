@@ -18,7 +18,7 @@ Before joining Derby, I worked with [Prof. Tinne Tuytelaars](https://www.esat.ku
 
   <a href="https://tabiiiqwq.github.io/rescue-website/" class="ns-project-link">
     <div class="ns-project">
-        <img src="projects/images/rescue.webp" alt="Diagram showing how ReSCUE translates a continuous stream of sign language video">
+        <img src="projects/images/rescue.webp" alt="A signer beside live Chinese and English captions in the ReSCUE demo">
         <div>
             <div class="ns-project-title">ReSCUE: Re-translation with Sentence Commitment for Unsegmented Long-Form Simultaneous Sign Language Translation</div>
             <div class="ns-project-description">ReSCUE translates continuous sign language video into live captions. It revises the current sentence as new signs arrive and finalizes it when it detects a sentence boundary.</div>
